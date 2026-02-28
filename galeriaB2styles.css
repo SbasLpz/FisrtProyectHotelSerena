@@ -1,0 +1,455 @@
+@font-face{
+	font-family: "IntegralCF-Bold.otf";
+	src: url(fonts/IntegralCF-Bold.otf);
+}
+
+@font-face{
+	font-family: "WorldwideHeadline.ttf";
+	src: url(fonts/WorldwideHeadline.ttf);
+}
+
+@font-face{
+	font-family: "MankSans";
+	src: url(fonts/MankSans.ttf);
+}
+
+
+
+
+@font-face{
+	font-family: "old";
+	src: url(fonts/OldStandard-Bold.ttf);
+}
+
+@font-face{
+	font-family: "olditalic";
+	src: url(fonts/OldStandard-Italic.ttf);
+}
+
+@font-face{
+	font-family: "supra";
+	src: url(fonts/Supra-Thin.otf);
+}
+
+
+@font-face{
+	font-family: "oldre";
+	src: url(fonts/OldStandard-Regular.ttf);
+}
+
+
+body {
+	margin: 0;
+	padding: 0;
+}
+
+
+.maxcon{
+	width: 100%;
+	height: 80px;
+	background-color:#303030;
+
+	position: fixed;
+	width: 100%;
+	z-index: 100;
+}
+
+.cajalogo{
+	width: 30%;
+	height: 80px;
+	float: left;
+	display: flex;
+	flex-direction: row;
+}
+
+	#logopic{
+		padding-left: 10%;
+		float: left;
+	width: 60px;
+	height: 50px;
+	padding-top: 10px;
+	}
+
+	#nombre{
+		float: right;
+	color: white;
+	font-size: 26px;
+	margin-left: 20px;
+	padding-top: 22px;
+	list-style: none;
+	}
+
+
+#header{
+	margin: auto;
+	width: 65%;
+	font-family: "IntegralCF-Bold.otf";
+	float: right;
+}
+
+ul, ol {
+	list-style: none;
+}
+
+.nav li a{
+	background-color: #303030;
+	color: white;
+	text-decoration: none;
+	padding: 10px 20px;
+	display: block;
+
+}
+
+
+.nav  li {
+	float: left;
+	background-color: yellow;
+}
+
+.nav li li {
+	float: left;
+	background-color: yellow;
+
+	background-color: #303030;
+}
+
+.nav li ul {
+	display: none;
+	position: absolute;
+
+	height: 20px;
+	width: 40px;
+}
+
+.nav li:hover > ul{
+	display: flex;
+	flex-direction: column;
+}
+
+
+.nav ul li ul li{
+	
+	width: 155px;
+	margin-left: -25px;
+	font-family: "supra";
+	font-size: 20px;
+	padding-bottom: 5px;
+}
+
+
+
+#capaAR{
+	padding-top: 30px;
+}
+
+.nav ul li ul{
+	border-radius: 4px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.picont{
+	width: 100%;
+	height: 350px;
+	background-image: linear-gradient(
+		rgba(0, 0, 0, 0.5),
+      	rgba(0, 0, 0, 0.5)
+	), url(imagenes/fondogale.jpg);
+	background-size: cover;
+
+}
+
+#textosP{
+	padding-top: 12%;
+}
+
+	#P2{
+		font-size: 50px;
+		font-family: "old";
+		color: white;
+		padding-left: 5%;
+	}
+
+
+
+
+
+
+
+
+
+.capa-gale{
+	width: 100%;
+	background-color: white;
+	height: 920px;
+}
+
+
+	.capa1{
+		width: 91%;
+		height: 250px;
+		margin-left: 4%;
+		display: flex;
+		padding-top: 5%;
+
+	}
+
+		#dominados{
+			padding-top: 1%;
+			padding-left: 6%;
+		}
+
+		#xd{
+			width: 22%;
+			height: 220px;
+			margin: 0 5px;
+		}
+
+
+
+	.capa2{
+		width: 91%;
+		height: 250px;
+		margin-left: 4%;
+		display: flex;
+	}
+
+
+	.capa3{
+		width: 91%;
+		height: 250px;
+		margin-left: 4%;
+		display: flex;
+	}
+
+
+
+
+
+
+
+		.barrabotones ul {
+			display: flex;
+			padding-left: 38%;
+			padding-top: 1%;
+		}
+
+		.barrabotones ul li{
+			list-style: none;
+			margin: 0 8px;
+		}
+
+		.barrabotones ul a li{
+			text-decoration: none;
+			color: white;
+		}
+
+
+			#boton1{
+				background-color: #303030;
+				padding: 15px 20px;
+			}
+
+			#boton2{
+				background-color: #303030;
+				padding: 15px 20px;
+			}
+
+			#boton3{
+				background-color: #303030;
+				padding: 15px 20px;
+			}
+
+
+				#boton1:hover{
+					background-color: #5A5B5C;
+				}
+				#boton2:hover{
+					background-color: #5A5B5C;
+				}
+				#boton3:hover{
+					background-color: #5A5B5C;
+				}
+
+
+
+
+
+
+
+
+.portada{
+	width: 100%;
+	height: 450px;
+	background-image: linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ), url(imagenes/fondo.jpg) ;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+	#pt{
+		text-align: center;
+		font-family: "old";
+		font-size: 40px;
+		padding-top: 6%;
+		color: white;
+	}
+
+	#st{
+		text-align: center;
+		font-family: "olditalic";
+		font-size: 38px;
+		color: white;
+	}
+
+	#tt{
+		text-align: center;
+		font-family: "supra";
+		font-size: 20px;
+		color: white;
+		padding-top: 2%;
+		
+	}
+
+
+.cortobo{
+	margin-top: 5%;
+	text-align: center;
+  }
+
+#textoxd{
+	
+}
+#nk{
+	font-family: "supra";
+	letter-spacing: 2px;
+	text-decoration: none;
+	
+	font-size: 16px;
+color: #FFF;
+margin: 20px;
+padding: 12px 45px 12px 45px ;
+	
+background-color:#C19B76;
+border-radius:10px;
+}
+
+
+
+
+
+
+
+.pie{
+	width: 100%;
+	height: 270px;
+	background-color: black;
+}
+
+	.caja-options1{
+		width: 40%;
+		height: 270px;
+		color: #74757F;
+		float: left;
+
+		margin-left: 4%;
+	}
+
+
+		#texto-arriba{
+			font-family: "old";
+			text-align: center;
+			font-size: 25px;
+			letter-spacing: 1px;
+			padding-top: 5%;
+			color: white;
+		}
+
+		#hr-edit1{
+			height: 1px;
+			border: 0;
+			background-color: #74757F;
+			width: 700px;
+		}
+
+
+.texto-abajo{
+	font-family: "supra";
+	font-size: 18px;
+
+	padding-left: 20%;
+	padding-right: 20%;
+}
+
+		#ubicacion{
+			height: 50px;
+			display: flex;
+		}
+
+		#icon-ubi{
+			height: 25px;
+			padding-top: 2%;
+			padding-right: 5%;
+		}
+
+		#icon-telef{
+			height: 35px;
+			padding-top: 1%;
+			padding-right: 2%;
+			float: left;
+		}	
+
+		#icon-gmail{
+			height: 35px;
+			float: left;
+			padding-right: 5px;
+		}
+
+
+		#texto-mail{
+			padding-top: 10px;
+		}
+
+
+.caja-options2{
+	width: 40%;
+	height: 270px;
+	color: white;
+	float: right;
+}
+
+	.texto-abajo2{
+		font-family: "supra";
+		font-size: 20px;
+
+		padding-left: 35%;
+	}
+
+	#hr-edit2{
+		height: 1px;
+			border: 0;
+			background-color: #74757F;
+			width: 400px;
+	}
+
+		#icon-face{
+			height: 50px;
+		}
+
+		#icon-whapp{
+			height: 50px;
+			padding-left: 5%;
+		}

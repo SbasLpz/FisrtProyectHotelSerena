@@ -1,0 +1,561 @@
+@font-face{
+	font-family: "IntegralCF-Bold.otf";
+	src: url(fonts/IntegralCF-Bold.otf);
+}
+
+@font-face{
+	font-family: "WorldwideHeadline.ttf";
+	src: url(fonts/WorldwideHeadline.ttf);
+}
+
+@font-face{
+	font-family: "MankSans";
+	src: url(fonts/MankSans.ttf);
+}
+
+
+
+
+@font-face{
+	font-family: "old";
+	src: url(fonts/OldStandard-Bold.ttf);
+}
+
+@font-face{
+	font-family: "olditalic";
+	src: url(fonts/OldStandard-Italic.ttf);
+}
+
+@font-face{
+	font-family: "supra";
+	src: url(fonts/Supra-Thin.otf);
+}
+
+
+@font-face{
+	font-family: "oldre";
+	src: url(fonts/OldStandard-Regular.ttf);
+}
+
+
+body {
+	margin: 0;
+	padding: 0;
+}
+
+
+.maxcon{
+	width: 100%;
+	height: 80px;
+	background-color:#303030;
+
+	position: fixed;
+	width: 100%;
+	z-index: 100;
+}
+
+.cajalogo{
+	width: 30%;
+	height: 80px;
+	float: left;
+	display: flex;
+	flex-direction: row;
+}
+
+	#logopic{
+		padding-left: 10%;
+		float: left;
+	width: 60px;
+	height: 50px;
+	padding-top: 10px;
+	}
+
+	#nombre{
+		float: right;
+	color: white;
+	font-size: 26px;
+	margin-left: 20px;
+	padding-top: 22px;
+	list-style: none;
+	}
+
+
+#header{
+	margin: auto;
+	width: 65%;
+	font-family: "IntegralCF-Bold.otf";
+	float: right;
+}
+
+
+
+ul, ol {
+	list-style: none;
+}
+
+.nav li a{
+	background-color: #303030;
+	color: white;
+	text-decoration: none;
+	padding: 10px 20px;
+	display: block;
+
+}
+
+
+.nav  li {
+	float: left;
+	background-color: yellow;
+}
+
+.nav li li {
+	float: left;
+	background-color: yellow;
+
+	background-color: #303030;
+}
+
+.nav li ul {
+	display: none;
+	position: absolute;
+
+	height: 20px;
+	width: 40px;
+}
+
+.nav li:hover > ul{
+	display: flex;
+	flex-direction: column;
+}
+
+
+.nav ul li ul li{
+	
+	width: 155px;
+	margin-left: -25px;
+	font-family: "supra";
+	font-size: 20px;
+	padding-bottom: 5px;
+}
+
+
+
+#capaAR{
+	padding-top: 30px;
+}
+
+.nav ul li ul{
+	border-radius: 4px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.fondoturism{
+	width: 100%;
+	height: 300px;
+	background-image: linear-gradient(
+		rgba(0, 0, 0, 0.5),
+      	rgba(0, 0, 0, 0.5)
+	), url(imagenes/xd.png);
+	background-size: cover;
+	
+}
+
+	#textturis{
+		padding-top: 12%;
+		padding-left: 5%;
+		font-size: 50px;
+		font-family: "old";
+		color: white;
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+.contenedor{
+	width: 100%;
+	height: 600px;
+	background-color: white;
+}
+
+	#texto1{
+		font-family: "old";
+		font-size: 40px;
+		padding-top: 5%;
+		text-align: center;
+	}
+
+
+
+
+		#imagenmuseo{
+			width: 45%;
+			height: 380px;
+			float: right;
+			padding-right: 8%;
+			margin-top: 4%;
+		}
+
+
+	#texto2{
+		float: left;
+		width: 40%;
+		height: 380px;
+		background-color: yellow;
+		margin-top: 4%;
+		margin-left: 2%;
+	}
+
+.swiper-slide img{
+	width: 100%;
+}
+
+
+
+
+.contenedorLado{
+	width: 45%;
+	height: 380px;
+	background-color: #F5F6FA;
+	float: left;
+	margin-top: 4%;
+	margin-left: 4%;
+
+	font-family: "supra";
+	font-size: 15px;
+}
+
+	#tittle1{
+		font-size: 20px;
+		padding-bottom: 4%;
+	}
+
+	#tittle1 b{
+		padding-right: 3%;
+	}
+
+
+
+.flexcont {
+	width: 25%;
+	height: 60px;
+	background-color: #F5F6FA;
+	float: right;
+	margin-top: 3%;
+	font-size: 18px;
+}
+
+
+
+	#iconsit{
+		width: 25px;
+		height: 25px;
+		margin-top: -2px;
+	}
+
+	#ie {
+		float: right;
+	}
+
+
+	.infoabajo2{
+		margin-top: 5%;
+	}
+
+
+	#iconsit2{
+		width: 25px;
+		height: 25px;
+	}
+
+	#ie2{
+		float: right;
+	}
+
+
+
+
+
+
+
+
+
+.contenedor2{
+	width: 100%;
+	height: 600px;
+	background-color: #F5F6FA;
+}
+
+	#texto1-2{
+		font-family: "old";
+		font-size: 40px;
+		padding-top: 5%;
+		text-align: center;
+	}
+
+
+
+
+		#imagenmuseo{
+			width: 45%;
+			height: 380px;
+			float: right;
+			padding-right: 8%;
+			margin-top: 4%;
+		}
+
+
+	#texto2{
+		float: left;
+		width: 40%;
+		height: 380px;
+		background-color: yellow;
+		margin-top: 4%;
+		margin-left: 2%;
+	}
+
+.swiper-slide img{
+	width: 100%;
+}
+
+
+
+.xd .swiper-container{
+	float: left;
+	margin-top: 4%;
+	margin-left: 4%;
+}
+.contenedorLado2{
+	width: 45%;
+	height: 380px;
+	background-color: white;
+	float: right;
+	margin-top: 4%;
+	margin-right: 5%;
+
+	font-family: "supra";
+	font-size: 15px;
+}
+
+	#tittle1{
+		font-size: 20px;
+		padding-bottom: 4%;
+	}
+
+	#tittle1 b{
+		padding-right: 3%;
+	}
+
+
+
+.flexcont2 {
+	width: 30%;
+	height: 60px;
+	background-color: white;
+	float: right;
+	margin-top: 3%;
+	font-size: 18px;
+}
+
+
+
+	#iconsit2{
+		width: 25px;
+		height: 25px;
+		margin-top: -2px;
+	}
+
+	#ie2 {
+		float: right;
+	}
+
+
+	.infoabajo2{
+		margin-top: 5%;
+	}
+
+
+	#iconsit2-2{
+		width: 25px;
+		height: 25px;
+	}
+
+	#ie2-2{
+		float: right;
+		margin-right: 20px;
+	}
+
+
+	#ie3{
+		float: right;
+		margin-right: 20px;
+		text-decoration: none;
+	}
+
+
+
+
+
+
+
+
+
+.pie{
+	width: 100%;
+	height: 270px;
+	background-color: black;
+}
+
+	.caja-options1{
+		width: 40%;
+		height: 270px;
+		color: #74757F;
+		float: left;
+
+		margin-left: 4%;
+	}
+
+
+		#texto-arriba{
+			font-family: "old";
+			text-align: center;
+			font-size: 25px;
+			letter-spacing: 1px;
+			padding-top: 5%;
+			color: white;
+		}
+
+		#hr-edit1{
+			height: 1px;
+			border: 0;
+			background-color: #74757F;
+			width: 700px;
+		}
+
+
+.texto-abajo{
+	font-family: "supra";
+	font-size: 18px;
+
+	padding-left: 20%;
+	padding-right: 20%;
+}
+
+		#ubicacion{
+			height: 50px;
+			display: flex;
+		}
+
+		#icon-ubi{
+			height: 25px;
+			padding-top: 2%;
+			padding-right: 5%;
+		}
+
+		#icon-telef{
+			height: 35px;
+			padding-top: 1%;
+			padding-right: 2%;
+			float: left;
+		}	
+
+		#icon-gmail{
+			height: 35px;
+			float: left;
+			padding-right: 5px;
+		}
+
+
+		#texto-mail{
+			padding-top: 10px;
+		}
+
+
+.caja-options2{
+	width: 40%;
+	height: 270px;
+	color: white;
+	float: right;
+}
+
+	.texto-abajo2{
+		font-family: "supra";
+		font-size: 20px;
+
+		padding-left: 35%;
+	}
+
+	#hr-edit2{
+		height: 1px;
+			border: 0;
+			background-color: #74757F;
+			width: 400px;
+	}
+
+		#icon-face{
+			height: 50px;
+		}
+
+		#icon-whapp{
+			height: 50px;
+			padding-left: 5%;
+		}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .swiper-container {
+      width: 40%;
+    height: 380px;
+    float: right;
+    margin-right: 5%;
+    margin-top: 4%;
+    }
+
+   
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #fff;
+      /* Center slide text vertically */
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: -webkit-flex;
+      display: flex;
+      -webkit-box-pack: center;
+      -ms-flex-pack: center;
+      -webkit-justify-content: center;
+      justify-content: center;
+      -webkit-box-align: center;
+      -ms-flex-align: center;
+      -webkit-align-items: center;
+      align-items: center;
+    }

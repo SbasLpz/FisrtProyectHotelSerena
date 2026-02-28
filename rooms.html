@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>ROOMS</title>
+	<link rel="stylesheet" type="text/css" href="estilos-rooms.css">
+	<meta charset="utf-8">
+
+
+	<link rel="stylesheet" type="text/css" href="jsArchivos/dist/css/swiper.min.css">
+</head>
+<body>
+	<header class="maxcon">
+		<div class="cajalogo">
+			<img src="imagenes/hotel.png" id="logopic">
+
+			<div id="nombre">Hotel Serena</div>
+		</div>
+
+		<div id="header">
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+
+                <li><a href="rooms.html">HABITACIONES</a>
+                    <ul>
+                        <li id="capaAR"><a href="habitacion-sencilla.html">Sencilla</a></li>
+                        <li><a href="HabitacioDoble.html">Doble</a></li>
+                        <li id="capa2r"><a href="Habitacion_TRIPLE.html">Triple</a></li>
+                    </ul>
+                </li>
+                    
+                <li><a href="Ubicacion.html">UBICACION</a></li>
+                <li><a href="galeria.html">GALERIA</a></li>
+                <li><a href="turismo.html">TURISMO</a></li>
+                <li><a href="#">X</a></li>
+            </ul>
+        </nav>
+</div>
+	</header>
+
+
+	<section class="picont">
+		<articles>
+			<div id="textosP">
+				<div id="P1">----- BOOK </div>
+				<div id="P2"> HABITACIONES </div>
+			</div>
+
+			<div class="subparte">
+				<ul class="modelos">
+					<li>HOME</li>>
+					<li>ROOMS</li>>
+					<li>SINGLE ROOM</li>
+				</ul>
+			</div>
+		</article>
+	</section>
+
+
+
+
+	<section class="parte2">
+		<article class="cajas">
+
+			<div id="caja1">
+				<div class="controladorC1">
+				<div id="caja1-text1">Precios</div>
+
+					<div id="caja1-text2">
+						<ul>
+							<li>$36.55</li>
+							<li>$46.99</li>
+							<li>$57.43</li>
+							<li>$41.77</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+
+			<div id="caja2">
+				<div class="controladorC1">
+				<div id="caja2-text1">Servicios</div>
+
+				<div id="caja2-text2">
+				Todas estan quipadas con Wi-fi gratis, lavanderia, aparcamento son costo, desayuno continental gratuito, cafe y té, sericio de taxi y informacion de turismo 
+				</div>
+				</div>
+			</div>
+
+			<div id="caja3">
+				<div class="controladorC1">
+				<div id="caja2-text1">Descripcion</div>
+
+				<div id="caja2-text2">
+				Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+				</div>
+				</div>
+			</div>
+
+			<div id="caja3">
+				<div class="controladorC1">
+				<div id="caja2-text1">Guests</div>
+
+				<div id="caja2-text2">
+				2 guests
+				</div>
+				</div>
+			</div>
+		</article>
+	</section>
+
+
+
+
+	<section class="reseracont">
+		<img src="imagenes/gale/es30.jpg" class="toallaimg">
+
+		<form class="elform">
+    <div class="registro">
+
+            <div>
+                <input type="text" name="nom" placeholder="Nombre" class="nombre">
+
+                <input type="text" name="ape" placeholder="Apellido" class="apellido">
+            </div>
+
+
+
+            <div class="orientar">
+                <div id="botonREdec">
+                    <input id="botonRE1" type="text" required name="correo" placeholder="G-mail" style="width: 340px; height: 15px;">
+                </div>
+            </div>
+
+
+            <div>
+            <input type="text" name="" placeholder="numero" style="float: right;" id="nume" required>
+
+            <input type="text" name="" placeholder="+ 503" style="float: left;" id="pref">
+            </div>
+
+<div>
+
+
+
+
+
+
+            <input type="text" id="demo" class="demo" placeholder="Check in" style="float: left;">
+            <div id="datetime-demo-holder" class="datetime-folder">
+                <script type="text/javascript">
+                    tail.DateTime("#demo");
+
+                    tail.DateTime("#demo", {
+  position: "#datetime-demo-holder", 
+  startOpen: true,
+  stayOpen: true
+});
+
+                    tail.DateTime("#demo", {
+  dateFormat: 'YYYY-mm-dd'
+});
+
+
+
+
+
+
+
+                    tail.DateTime("#demo", {
+  dateRanges: [
+    // Will Disable 05-JAN -> 07-JAN completely
+    {
+      start: new Date(2018, 0, 5),
+      end: new Date(2018, 0, 7)
+      /* days: true */                // This is the default
+    },
+
+    // Will Disable Each Sunday and Saturday in FEB
+    {
+      start: new Date(2018, 1, 1),
+      end: new Date(2018, 1, 28),
+      days: ["SUN", "SAT"]
+    },
+
+    // Will Disable Each Sunday and Saturday in General
+    {
+      days: ["SUN", "SAT"]
+    }
+  ]
+});
+
+
+
+
+                    tail.DateTime("#demo", {
+  // "top", "left", "right" or "bottom"
+  position: "bottom"
+});
+
+
+                    tail.DateTime("#demo", {
+  dateFormat: "YYYY-mm-dd",
+  timeFormat: "HH:ii:ss"
+});
+
+                    tail.DateTime("#demo", {
+  weekStart: 0 // Sunday
+});
+
+                </script>
+            </div>
+
+
+            <input type="text" id="demo" class="demo" placeholder="Check out" style="float: left; margin-left: 11px;">
+            <div id="datetime-demo-holder" class="datetime-folder">
+                <script type="text/javascript">
+                    tail.DateTime("#demo");
+
+                    tail.DateTime("#demo", {
+  position: "#datetime-demo-holder", 
+  startOpen: true,
+  stayOpen: true
+});
+
+                    tail.DateTime("#demo", {
+  dateFormat: 'YYYY-mm-dd'
+});
+
+
+
+
+
+
+
+                    tail.DateTime("#demo", {
+  dateRanges: [
+    // Will Disable 05-JAN -> 07-JAN completely
+    {
+      start: new Date(2018, 0, 5),
+      end: new Date(2018, 0, 7)
+      /* days: true */                // This is the default
+    },
+
+    // Will Disable Each Sunday and Saturday in FEB
+    {
+      start: new Date(2018, 1, 1),
+      end: new Date(2018, 1, 28),
+      days: ["SUN", "SAT"]
+    },
+
+    // Will Disable Each Sunday and Saturday in General
+    {
+      days: ["SUN", "SAT"]
+    }
+  ]
+});
+
+
+
+
+                    tail.DateTime("#demo", {
+  // "top", "left", "right" or "bottom"
+  position: "bottom"
+});
+
+
+                    tail.DateTime("#demo", {
+  dateFormat: "YYYY-mm-dd",
+  timeFormat: "HH:ii:ss"
+});
+
+                    tail.DateTime("#demo", {
+  weekStart: 0 // Sunday
+});
+
+                </script>
+            </div>
+
+
+
+
+
+
+
+
+
+</div>
+
+
+            
+
+
+
+            <div>
+                <input type="text" name="chilld" placeholder="Niños" class="niños">
+
+                <input type="text" name="adult" placeholder="Adultos" class="adultos">
+            </div>
+
+            <div class="orientarB">
+                <input type="submit" name="RESERVAR" value="RESERVAR" class="botonRE5">
+            </div>
+
+            
+
+        </div>
+
+
+
+</form>
+	</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="habitaciones">
+	<div id="estilo-room">
+		Our Romms
+	</div>
+
+	<div class="contenedor-rooms">
+		<div>
+			<img src="imagenes/gale/es36.jpg" id="pic1-habitaciones">
+		</div>
+
+		<div>
+			<img src="imagenes/gale/es14.jpg" id="pic2-habitaciones">
+		</div>
+
+		<div>
+			<img src="imagenes/gale/es46.jpg" id="pic3-habitaciones">
+		</div>
+	</div>
+
+
+
+	<div class="contenedor-opciones">
+		<div class="contet-op1">
+			From $25 * 1 guest
+
+			<div id="parraf-below">Single Room</div>
+		</div>
+
+
+		<div class="contente-op2">
+			From $35 * 2 guests
+
+			<div id="parraf-below">Double Room</div>
+		</div>
+
+
+		<div class="contente-op3">
+			From $35 * 2 guests
+
+			<div id="parraf-below">Double Room</div>
+		</div>
+	</div>
+</section>
+
+
+<footer class="pie">
+	<div class="caja-options1">
+        <div id="texto-arriba"> 
+        Información de contacto 
+        <hr id="hr-edit1">
+        </div>
+            <div class="texto-abajo"> 
+                <div id="ubicacion"> 
+                   <img src="imagenes/icons/ubicacionSI.png" id="icon-ubi">
+                    4ª calle poniente, n. 2323, Colonia Flor Blanca
+                   
+                </div>
+
+                <p>
+                    <img src="imagenes/icons/telefonoSI.png" id="icon-telef">
+                    503+ 2260-7544<br>
+                    503+ 2260-7545 
+                </p>
+
+                <p >
+                    <img src="imagenes/icons/gmail.png" id="icon-gmail">
+               <div id="texto-mail"> info@hotelserena.com.sv</div>
+                </p>
+            </div>
+
+            
+      
+    </div>
+
+
+    <div class="caja-options2">
+        <div id="texto-arriba">
+            Redes Sociales
+        <hr id="hr-edit2">
+        </div>
+
+            <div class="texto-abajo2">
+                <img src="imagenes/icons/facebook.png" id="icon-face">
+                <img src="imagenes/icons/whatsapp.png" id="icon-whapp">
+            </div>
+    </div>
+</footer>
+
+
+
+
+
+<script src="jsArchivos/dist/js/swiper.min.js"></script>
+
+
+  <script>
+    var swiper = new Swiper('.swiper-container', {
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+    });
+  </script>
+
+
+
+  <script type="text/javascript">function add_chatinline(){var hccid=64791122;var nt=document.createElement("script");nt.async=true;nt.src="https://mylivechat.com/chatinline.aspx?hccid="+hccid;var ct=document.getElementsByTagName("script")[0];ct.parentNode.insertBefore(nt,ct);}
+add_chatinline(); </script>
+</body>
+</html>

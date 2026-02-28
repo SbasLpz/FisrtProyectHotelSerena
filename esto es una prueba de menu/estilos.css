@@ -1,0 +1,54 @@
+#bar ul li {
+    background-color:#2e518b;
+}
+
+#bar ul {
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+#bar ul a {
+    display:block;
+    color:#fff;
+    text-decoration:none;
+    font-weight:400;
+    font-size:15px;
+    padding:10px;
+    font-family:"HelveticaNeue", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+
+#bar ul li {
+    position:relative;
+    float:left;
+    margin:0;
+    padding:0;
+}
+
+#bar ul li:hover {
+    background:#5b78a7;
+}
+
+#bar ul ul {
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    padding:0;
+}
+
+#bar ul ul li {
+    float:none;
+    width:150px
+}
+
+#bar ul ul a {
+    line-height:120%;
+    padding:10px 15px;
+}
+
+#bar ul li:hover > ul {
+    display:block;
+}

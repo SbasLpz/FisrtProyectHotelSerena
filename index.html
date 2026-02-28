@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Hotel Serena Pagina Web</title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" type="text/css" href="estilos.css">
+    <link rel="stylesheet" type="text/css" href="js/tel/css/intlTelInput.css">
+
+    <link rel="stylesheet" type="text/css" href="js/calenda/css/tail.datetime-default-blue.css">
+    <script src="js/calenda/js/tail.datetime.js"></script>
+
+</head>
+<body>
+	<header class="maxcon">
+        <div class="cajalogo">
+            <img src="imagenes/hotel.png" id="logopic">
+
+            <div id="nombre">Hotel Serena</div>
+        </div>
+
+
+<div id="header">
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+
+                <li><a href="rooms.html">HABITACIONES</a>
+                    <ul>
+                        <li id="capaAR"><a href="habitacion-sencilla.html">Sencilla</a></li>
+                        <li><a href="HabitacioDoble.html">Doble</a></li>
+                        <li id="capa2r"><a href="Habitacion_TRIPLE.html">Triple</a></li>
+                    </ul>
+                </li>
+                    
+                <li><a href="Ubicacion.html">UBICACION</a></li>
+                <li><a href="galeria.html">GALERIA</a></li>
+                <li><a href="turismo.html">TURISMO</a></li>
+                <li><a href="#">X</a></li>
+            </ul>
+        </nav>
+</div>
+
+    </header>
+
+	<section class="CAJAG">
+
+		<article class="cajaA">
+				
+				<div class="texto1">
+					EN EL CORAZÓN DE<br>SAN SALVADOR
+				</div>
+				<div class="texto2">
+					REGISTRATE CON NOSOTROS
+				</div>
+		</article>
+
+
+
+		<form class="elform">
+    <div class="registro">
+
+            <div>
+                <input type="text" name="nom" placeholder="Nombre" class="nombre">
+
+                <input type="text" name="ape" placeholder="Apellido" class="apellido">
+            </div>
+
+
+
+            <div class="orientar">
+                <div id="botonREdec">
+                    <input id="botonRE1" type="text" required name="correo" placeholder="G-mail" style="width: 340px; height: 15px;">
+                </div>
+            </div>
+
+
+            <div>
+            <input type="text" name="" placeholder="numero" style="float: right;" id="nume" required>
+
+            <input type="text" name="" placeholder="+ 503" style="float: left;" id="pref">
+            </div>
+
+<div>
+
+
+
+
+
+
+            <input type="text" id="demo" class="demo" placeholder="Check in" style="float: left;">
+            <div id="datetime-demo-holder" class="datetime-folder">
+                <script type="text/javascript">
+                    tail.DateTime("#demo");
+
+                    tail.DateTime("#demo", {
+  position: "#datetime-demo-holder", 
+  startOpen: true,
+  stayOpen: true
+});
+
+                    tail.DateTime("#demo", {
+  dateFormat: 'YYYY-mm-dd'
+});
+
+
+
+
+
+
+
+                    tail.DateTime("#demo", {
+  dateRanges: [
+    // Will Disable 05-JAN -> 07-JAN completely
+    {
+      start: new Date(2018, 0, 5),
+      end: new Date(2018, 0, 7)
+      /* days: true */                // This is the default
+    },
+
+    // Will Disable Each Sunday and Saturday in FEB
+    {
+      start: new Date(2018, 1, 1),
+      end: new Date(2018, 1, 28),
+      days: ["SUN", "SAT"]
+    },
+
+    // Will Disable Each Sunday and Saturday in General
+    {
+      days: ["SUN", "SAT"]
+    }
+  ]
+});
+
+
+
+
+                    tail.DateTime("#demo", {
+  // "top", "left", "right" or "bottom"
+  position: "bottom"
+});
+
+
+                    tail.DateTime("#demo", {
+  dateFormat: "YYYY-mm-dd",
+  timeFormat: "HH:ii:ss"
+});
+
+                    tail.DateTime("#demo", {
+  weekStart: 0 // Sunday
+});
+
+                </script>
+            </div>
+
+
+            <input type="text" id="demo" class="demo" placeholder="Check out" style="float: left; margin-left: 11px;">
+            <div id="datetime-demo-holder" class="datetime-folder">
+                <script type="text/javascript">
+                    tail.DateTime("#demo");
+
+                    tail.DateTime("#demo", {
+  position: "#datetime-demo-holder", 
+  startOpen: true,
+  stayOpen: true
+});
+
+                    tail.DateTime("#demo", {
+  dateFormat: 'YYYY-mm-dd'
+});
+
+
+
+
+
+
+
+                    tail.DateTime("#demo", {
+  dateRanges: [
+    // Will Disable 05-JAN -> 07-JAN completely
+    {
+      start: new Date(2018, 0, 5),
+      end: new Date(2018, 0, 7)
+      /* days: true */                // This is the default
+    },
+
+    // Will Disable Each Sunday and Saturday in FEB
+    {
+      start: new Date(2018, 1, 1),
+      end: new Date(2018, 1, 28),
+      days: ["SUN", "SAT"]
+    },
+
+    // Will Disable Each Sunday and Saturday in General
+    {
+      days: ["SUN", "SAT"]
+    }
+  ]
+});
+
+
+
+
+                    tail.DateTime("#demo", {
+  // "top", "left", "right" or "bottom"
+  position: "bottom"
+});
+
+
+                    tail.DateTime("#demo", {
+  dateFormat: "YYYY-mm-dd",
+  timeFormat: "HH:ii:ss"
+});
+
+                    tail.DateTime("#demo", {
+  weekStart: 0 // Sunday
+});
+
+                </script>
+            </div>
+
+
+
+
+
+
+
+
+
+</div>
+
+
+            
+
+
+
+            <div>
+                <input type="text" name="chilld" placeholder="Niños" class="niños">
+
+                <input type="text" name="adult" placeholder="Adultos" class="adultos">
+            </div>
+
+            <div class="orientarB">
+                <input type="submit" name="RESERVAR" value="RESERVAR" class="botonRE5">
+            </div>
+
+            
+
+        </div>
+</form>
+
+
+
+
+
+
+
+
+    </section>
+
+
+    <section class="fondoback">
+    	<img src="imagenes/zonaA.jpg" id="imagen2">
+
+    	<article class="cajatext">
+    		<font id="t1">Relajate en nuestro </font><em id="t2">hotel</em>
+
+    		<p>
+    			Nuestra política de calidad refleja esta filosofía de trabajo: “Ofrecer a nuestros clientes un ambiente de tranquilidad en donde el servicio es nuestra prioridad”, contando para su realización con la participación de todos nuestros empleados.</p>
+
+<p> Nuestra politica siemre ha sido y sera el ofrecer a nuestros clientes un ambiente de tranquilidad en donde el servicio es nuestra prioridad, mejorando día a día</p>
+    		
+    			
+
+    			<div class="datos">
+    				<div id="tx-1"> José Roberto López </div>
+    				<div id="tx-2">General Manager, Hotel Serena</div>
+    			</div>
+    	</article>
+    </section>
+
+
+    <section class="controoms">
+    	<div id="ourrooms">Nuestras <font id="txP">Habitaciones</font></div>
+
+    	<article class="contentimg">
+	    	<img src="imagenes/hab1.jpg" id="hab1">
+	    	<img src="imagenes/hab2.jpg" id="hab2">
+	   		<img src="imagenes/hab3.jpg" id="hab3">
+    	</article>
+
+
+    	<div class="contenedor-info">
+	    	<article class="contentinfo">
+	    		<div class="info1">
+	    			Costo de $36.55  *  1 huesped
+	    		</div>
+	    		<div id="subinf2">
+	    			Habitación Sencilla
+	    		</div>
+	    	</article>
+
+	    	<article class="contentinfo">
+	    		<div class="info1">
+	    			Costo de $46.99 * 2 huespedes
+	    		</div>
+	    		<div id="subinf2">
+	    			Habitación Doble
+	    		</div>
+	    	</article>
+
+	    	<article class="contentinfo">
+	    		<div class="info1">
+	    			Costo de $57.43 * 3 huespedes
+	    		</div>
+	    		<div id="subinf2">
+	    			Habitación Triple
+	    		</div>
+	    	</article>
+	    </div>
+
+
+	    <div class="conboton">
+    		<a href="galeria.html" id="estbo"><font> VER HABITACIONES</font></a>
+    	</div>
+    </section>
+
+
+
+
+    <section class="gacontent">
+    	<div id="ttdec">Galería</div>
+
+    	<article class="collage">
+    		<dir class="capa1">
+	    		<img src="collage/pic1.jpg" id="pic1">
+	    		<img src="collage/pic2.jpg" id="pic2">
+	    		<img src="collage/pic3.jpg" id="pic3">
+    		</dir>
+
+    		<dir class="capa2">
+    			<img src="collage/base1.jpg" id="base1">
+    			<img src="collage/centerpic.jpg" id="centerpic">
+    			<img src="collage/base2.jpg" id="base2">
+    		</dir>
+    	</article>
+    </section>
+
+
+
+
+    <section class="ca-se">
+    	<dir class="servename">
+    		Grandes Servicios <font> para Grandes Clientes</font>
+    	</dir>
+
+    	<article class="contentservices">
+    		
+    		<div class="block1">
+    			<img src="imagenes/iconducha.png" id="icon1">
+    			<div id="texto-1">Agua Caliente</div>
+    			<div id="parraf1">
+    				Ofrecemos e servicio de agua caliente para las duchas de todas nuestras habitaciones.
+    			</div>
+    		</div>
+
+    		<div class="block1">
+    			<img src="imagenes/icon2.png" id="icon2">
+    			<div id="texto-1">Wi-Fi Gratis</div>
+    			<div id="parraf1">
+    				Le damos a nuestros huespedes Wi-Fi gratis y de alta velocidad con cobertura en toda el area del hotel.
+    			</div>
+    		</div>
+
+    		<div class="block1">
+    			<img src="imagenes/icon3.png" id="icon3">
+    			<div id="texto-1">Desayunos</div>
+    			<div id="parraf1">
+    				Desayunos gratis, uno especial para cada dia de la semana.
+    			</div>
+    		</div>
+
+    		<div class="block1">
+    			<img src="imagenes/icontaxi.png" id="icon4">
+    			<div id="texto-1">Taxi y Vehiculos</div>
+    			<div id="parraf1">
+    				Hotel Serena ofrece el servicio de taxi a todos nuestros huespedes, a la vez que proporcionamos informacion de alquileres de ehiculos para su conenencia.
+    			</div>
+    		</div>
+
+    	</article>
+    </section>
+
+
+
+    <section class="portada">
+    	<article class="cagcaps">
+    		<div id="pt">
+    			Disfruta lo Mejor
+    		</div>
+
+    		<div id="st">
+    			De El Salador
+    		</div>
+
+    		<div id="tt">
+    			Al rededor de nuestro hotel podras encontrar muchos sitios turisticos y emeblematicos</br> de nuestro querido El Salvador, conozca algunos de ellos.
+    		</div>
+
+    			<div class="cortobo">
+    				<div align="center" id="textoxd"><a href="turismo.html" id="nk"> VER TURISMO </a>
+    				</div>
+    			</div>
+    	</article>
+    </section>
+
+
+<footer class="pie">
+	<div class="caja-options1">
+        <div id="texto-arriba"> 
+        Información de contacto 
+        <hr id="hr-edit1">
+        </div>
+            <div class="texto-abajo"> 
+                <div id="ubicacion"> 
+                   <img src="imagenes/icons/ubicacionSI.png" id="icon-ubi">
+                    4ª calle poniente, n. 2323, Colonia Flor Blanca
+                   
+                </div>
+
+                <p>
+                    <img src="imagenes/icons/telefonoSI.png" id="icon-telef">
+                    503+ 2260-7544<br>
+                    503+ 2260-7545 
+                </p>
+
+                <p >
+                    <img src="imagenes/icons/gmail.png" id="icon-gmail">
+               <div id="texto-mail"> info@hotelserena.com.sv</div>
+                </p>
+            </div>
+
+            
+      
+    </div>
+
+
+    <div class="caja-options2">
+        <div id="texto-arriba">
+            Redes Sociales
+        <hr id="hr-edit2">
+        </div>
+
+            <div class="texto-abajo2">
+                <a href="https://www.facebook.com/HotelSerenaSV/"> <img src="imagenes/icons/facebook.png" id="icon-face"></a>
+                <img src="imagenes/icons/whatsapp.png" id="icon-whapp">
+            </div>
+
+
+
+    </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">function add_chatinline(){var hccid=64791122;var nt=document.createElement("script");nt.async=true;nt.src="https://mylivechat.com/chatinline.aspx?hccid="+hccid;var ct=document.getElementsByTagName("script")[0];ct.parentNode.insertBefore(nt,ct);}
+add_chatinline(); </script>
+
+</body>
+</html>
